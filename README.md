@@ -2,9 +2,9 @@
 
 ## Student Information
 
-Name: Your Name
+Name: Ernest James R. De Leon
 
-Course: BSIT
+Course: BSIT 3C
 
 ## Requirements
 
