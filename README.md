@@ -42,18 +42,18 @@ The following objectives were achieved during this activity:
 | Component        | Version                 |
 | ---------------- | ----------------------- |
 | Operating System | Windows 11              |
-| PHP              | Insert PHP version      |
-| Laravel          | Insert Laravel version  |
-| Composer         | Insert Composer version |
-| Git              | Insert Git version      |
-| MySQL            | Insert MySQL version    |
-| VS Code          | Insert VS Code version  |
+| PHP              | 8.5.6 PHP version       |
+| Laravel          | 5.31.0 Laravel version  |
+| Composer         | 2.9.8 Composer version  |
+| Git              | 2.51.0 Git version      |
+| MySQL            | 8.0.43 MySQL version    |
+| VS Code          | 1.132.0 VS Code version |
 
 ---
 
 # 4. Installation Steps
 
-## Step 1: Verify PHP Installation
+## Step 1: PHP Installation
 
 Command:
 
@@ -187,47 +187,39 @@ Contains migrations, factories, and seeders used for database management.
 
 # 6. Problems Encountered
 
-### 1. Composer was not recognized
-
-The terminal displayed an error stating that Composer was not recognized as a command.
-
-### 2. PHP PATH issue
+### 1. PHP PATH issue
 
 PHP commands did not work because the PHP installation path was not configured properly.
 
-### 3. Git push rejection error
+### 2. Git push rejection error
 
-The project could not be pushed to GitHub because the remote repository already contained files.
+GitHub rejected the push because the remote repository already contained files that were not present in the local repository.
 
 ---
 
 # 7. Solutions
 
-### 1. Composer solution
+### 1. PHP solution
 
-Composer was reinstalled and added to the system PATH.
+The PHP installation directory was added to the Windows environment variables, and the installation was verified using:
 
-### 2. PHP solution
+### 2. Git solution
 
-The PHP directory was added to the Windows environment variables.
-
-### 3. Git solution
-
-The repository history was synchronized and conflicts were resolved using Git commands.
+The local and remote repositories were synchronized by pulling the remote changes, resolving conflicts, and then pushing the project again.
 
 ---
 
 # 8. Screenshots
 
-| Screenshot           | Description                                |
-| -------------------- | ------------------------------------------ |
-| PHP_version.png      | Displays the installed PHP version         |
-| Composer_version.png | Displays the Composer version              |
-| laravel_version.png  | Displays the Laravel version               |
-| git_version.png      | Displays the Git version                   |
-| MySql_version.png    | Displays the MySQL version                 |
-| vscode.png           | Displays the project in Visual Studio Code |
-| homepage.png         | Displays the Laravel homepage              |
+| Screenshot           | Description                                   |
+| -------------------- | --------------------------------------------- |
+| PHP_version.png      | ![PHP](screenshots/PHP_version.png)           |
+| Composer_version.png | ![Composer](screenshots/Composer_version.png) |
+| laravel_version.png  | ![Laravel](screenshots/laravel_version.png)   |
+| git_version.png      | ![Git](screenshots/git_version.png)           |
+| MySql_version.png    | ![MySQL](screenshots/MySql_version.png)       |
+| vscode.png           | ![VS Code](screenshots/vscode.png)            |
+| homepage.png         | ![Homepage](screenshots/homepage.png)         |
 
 ---
 

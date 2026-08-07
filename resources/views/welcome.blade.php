@@ -8,10 +8,35 @@
             font-family: 'Segoe UI', sans-serif;
             background-color: #f4f6f8;
             display: flex;
+            flex-direction: column;
             justify-content: center;
             align-items: center;
             min-height: 100vh;
             margin: 0;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .intro h2 {
+            margin: 0 0 6px 0;
+            font-size: 26px;
+            color: #1a1a1a;
+        }
+
+        .intro p {
+            margin: 0;
+            color: #555;
+            font-size: 15px;
+        }
+
+        .developed-by {
+            margin-top: 4px;
+            font-size: 14px;
+            color: #4f46e5;
+            font-weight: 600;
         }
 
         .card {
@@ -54,6 +79,12 @@
 </head>
 <body>
 
+    <div class="intro">
+        <h2>Hello Laravel!</h2>
+        <p>Welcome to Client-Server Technologies.</p>
+        <p class="developed-by">Developed by: Ernest James R. De Leon</p>
+    </div>
+
     <div class="card">
         <h1>Student Information</h1>
 
@@ -79,7 +110,7 @@
 
         <div class="row">
             <span class="label">Subject</span>
-            <span class="value">Web Development</span>
+            <span class="value">ITST 302 - Client-Server Technologies</span>
         </div>
 
         <div class="row">
