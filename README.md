@@ -53,7 +53,7 @@ The following objectives were achieved during this activity:
 
 # 4. Installation Steps
 
-## Step 1: PHP Installation
+## Step 1: Verify PHP Installation
 
 Command:
 
@@ -195,6 +195,10 @@ PHP commands did not work because the PHP installation path was not configured p
 
 GitHub rejected the push because the remote repository already contained files that were not present in the local repository.
 
+### 3. Composer was not recognized
+
+Composer was not recognized as a command in the terminal.
+
 ---
 
 # 7. Solutions
@@ -206,6 +210,10 @@ The PHP installation directory was added to the Windows environment variables, a
 ### 2. Git solution
 
 The local and remote repositories were synchronized by pulling the remote changes, resolving conflicts, and then pushing the project again.
+
+### 3. Composer solution
+
+Installed Composer correctly and added it to the system PATH.
 
 ---
 
