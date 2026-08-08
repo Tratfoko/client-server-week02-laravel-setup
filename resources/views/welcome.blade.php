@@ -391,7 +391,7 @@
       <span class="section-title">Contact</span>
     </div>
     <div class="contact-row">
-      <div class="contact-item">GitHub: <a href="https://github.com/tratfoko" target="_blank" rel="noopener">tratfoko</a></div>
+      <div class="contact-item">GitHub: <a href="https://github.com/ejrdeleon" target="_blank" rel="noopener">ejrdeleon</a></div>
       <div class="contact-item">LinkedIn: <a href="https://www.linkedin.com/in/ernest-james-de-leon-8587b1321" target="_blank" rel="noopener">ernestjamesrdeleon</a></div>
     </div>
   </section>
